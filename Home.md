@@ -18,4 +18,4 @@ remotes::install_github("slzhang-fd/hmmgibbs")
 
 ## Usage 
 Check examples in 
-- [Single process model!](https://github.com/slzhang-fd/hmmgibbs/wiki/1.-Single-process-model)
+- [Single process model](https://github.com/slzhang-fd/hmmgibbs/wiki/1.-Single-process-model)
