@@ -9,7 +9,7 @@
 ## Install the `hmmgibbs` package from github
 ```
 ## install required packages
-required_packages <- c("remotes", "armspp", "MCMCpack")
+required_packages <- c("remotes", "armspp", "Rcpp", "RcppArmadillo", "MCMCpack")
 new_packages <- required_packages[!(required_packages %in% installed.packages()[,"Package"])]
 if(length(new_packages)) install.packages(new_packages)
 
